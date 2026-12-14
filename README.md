@@ -59,6 +59,7 @@ Java
 | [0015-3sum](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0039-combination-sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0229-majority-element-ii) |
 | [0384-shuffle-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0384-shuffle-an-array) |
@@ -131,6 +132,7 @@ Java
 |  |
 | ------- |
 | [0015-3sum](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0015-3sum) |
+| [0215-kth-largest-element-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1096-brace-expansion-ii) |
@@ -142,6 +144,7 @@ Java
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0215-kth-largest-element-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1882-process-tasks-using-servers) |
@@ -383,4 +386,12 @@ Java
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
