@@ -94,6 +94,7 @@ Java
 | [3693-climbing-stairs-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3693-climbing-stairs-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
 |  |
@@ -188,6 +189,7 @@ Java
 | [3524-find-x-value-of-array-i](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Minimax
 |  |
