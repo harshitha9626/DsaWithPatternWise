@@ -286,6 +286,7 @@ Java
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0206-reverse-linked-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3483-unique-3-digit-even-numbers) |
 ## Matrix
@@ -319,6 +320,7 @@ Java
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0237-delete-node-in-a-linked-list) |
