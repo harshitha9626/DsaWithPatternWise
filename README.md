@@ -76,6 +76,7 @@ Java
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2104-sum-of-subarray-ranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2747-count-zero-request-servers) |
@@ -271,6 +272,7 @@ Java
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -418,4 +420,8 @@ Java
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
