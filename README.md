@@ -168,6 +168,7 @@ Java
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0012-integer-to-roman) |
+| [0319-bulb-switcher](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0384-shuffle-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -434,4 +435,8 @@ Java
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
