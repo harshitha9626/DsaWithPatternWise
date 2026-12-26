@@ -98,6 +98,7 @@ Java
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
@@ -155,6 +156,7 @@ Java
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -247,6 +249,7 @@ Java
 | [3483-unique-3-digit-even-numbers](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -415,6 +418,7 @@ Java
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
 ## Ordered Set
 |  |
 | ------- |
