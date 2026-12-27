@@ -135,6 +135,7 @@ Java
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -187,6 +188,7 @@ Java
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3871-count-commas-in-range-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -419,6 +421,7 @@ Java
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
