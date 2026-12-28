@@ -101,6 +101,7 @@ Java
 | [3842-toggle-light-bulbs](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -307,6 +308,7 @@ Java
 | [1872-stone-game-viii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/1872-stone-game-viii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Recursion
 |  |
 | ------- |
