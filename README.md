@@ -91,6 +91,7 @@ Java
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3665-twisted-mirror-path-count) |
@@ -207,6 +208,7 @@ Java
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -264,6 +266,7 @@ Java
 | ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Combinatorics
 |  |
@@ -448,4 +451,16 @@ Java
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0319-bulb-switcher) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
