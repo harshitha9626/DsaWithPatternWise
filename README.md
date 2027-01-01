@@ -261,6 +261,7 @@ Java
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0278-first-bad-version) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -468,4 +469,8 @@ Java
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/harshitha9626/DsaWithPatternWise/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
